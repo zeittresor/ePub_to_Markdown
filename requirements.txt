@@ -1,0 +1,4 @@
+PyQt6>=6.6
+EbookLib>=0.18
+beautifulsoup4>=4.12
+markdownify>=0.11

@@ -1,0 +1,21 @@
+[project]
+name = "epub-markdown-viewer"
+version = "0.1.0"
+description = "Resizable PyQt6 EPUB viewer with Markdown export."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "PyQt6>=6.6",
+    "EbookLib>=0.18",
+    "beautifulsoup4>=4.12",
+    "markdownify>=0.11"
+]
+
+[project.scripts]
+epub-markdown-viewer = "epub_markdown_viewer.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
