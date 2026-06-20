@@ -2,6 +2,8 @@
 
 Resizable desktop app for opening EPUB documents, reading them in a GUI, and exporting them to Markdown.
 
+<img width="1289" height="839" alt="grafik" src="https://github.com/user-attachments/assets/fe556da3-fe4c-4000-a65e-31fd85c39c3f" />
+
 Original source / updates: `github.com/zeittresor`
 
 ## Features
